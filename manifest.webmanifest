@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Field Notes",
+  "short_name": "FieldNotes",
+  "description": "Field notes with location/sample photos, GPS, per-location CSV. Mobile-first.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": []
+}
